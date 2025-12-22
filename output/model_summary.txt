@@ -1,0 +1,33 @@
+
+DECISION TREE MODEL SUMMARY
+================================================================================
+
+Dataset: Iris Flower Classification
+Training Samples: 105
+Testing Samples: 45
+
+MODEL PARAMETERS:
+  Max Depth: 3
+  Min Samples Split: 5
+  Min Samples Leaf: 2
+  Criterion: gini
+
+MODEL STRUCTURE:
+  Total Nodes: 9
+  Leaf Nodes: 5
+  Actual Depth: 3
+  Balance Score: 0.2260
+
+PERFORMANCE:
+  Training Accuracy: 0.9714
+  Testing Accuracy: 0.9333
+  Misclassified Samples: 3
+
+FEATURE IMPORTANCE:
+  sepal length (cm)             : 0.0000
+  sepal width (cm)              : 0.0000
+  petal length (cm)             : 0.5418
+  petal width (cm)              : 0.4582
+
+================================================================================
+Generated: 2025-12-22 08:11:13.600447
